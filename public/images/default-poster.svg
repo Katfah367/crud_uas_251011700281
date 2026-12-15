@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <circle cx="200" cy="240" r="64" fill="none" stroke="#38bdf8" stroke-width="6"/>
+  <polygon points="184,212 232,240 184,268" fill="#38bdf8"/>
+  <text x="200" y="345" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#f8fafc" text-anchor="middle">BIOSKOP NUSANTARA</text>
+  <text x="200" y="378" font-family="Arial, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">Poster Film</text>
+</svg>
